@@ -319,4 +319,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **CoinSage** - *Your specialized AI financial advisor with complete transparency and domain-specific expertise.*#   C o i n S a g e  
  #   C o i n S a g e  
+ #   C o i n S a g e  
  
